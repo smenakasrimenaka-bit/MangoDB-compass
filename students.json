@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Arun",
+    "age": 20,
+    "course": "BSc CT",
+    "city": "Erode"
+  },
+  {
+    "name": "Priya",
+    "age": 21,
+    "course": "BCA",
+    "city": "Chennai"
+  },
+  {
+    "name": "Kumar",
+    "age": 19,
+    "course": "BSc CT",
+    "city": "Coimbatore"
+  }
+]
